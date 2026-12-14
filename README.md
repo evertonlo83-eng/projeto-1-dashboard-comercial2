@@ -1,4 +1,4 @@
-# Projeto 2 — Dashboard Comercial em Power BI
+# Projeto 1 — Dashboard Comercial em Power BI
 
 Dashboard comercial de uma distribuidora fictícia, construído em Power BI
 para acompanhar faturamento, margem e meta por região, canal e produto.
